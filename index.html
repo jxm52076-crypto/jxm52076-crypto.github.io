@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>马佳欣 Jiaxin Ma · 个人作品集</title>
+    <meta
+      name="description"
+      content="马佳欣，华东师范大学地理学硕士在读。这里记录了我的智能差旅助手、全球土壤呼吸预测和安康引航 GIS 项目，以及全栈开发与科研经历。"
+    />
+    <meta name="theme-color" content="#fce5d0" />
+    <meta property="og:title" content="马佳欣 Jiaxin Ma · 个人作品集" />
+    <meta property="og:description" content="从地理建模到 AI 应用开发，我做过的项目和研究。" />
+    <meta property="og:image" content="https://jxm52076-crypto.github.io/assets/mountains.webp" />
+    <link rel="icon" href="assets/peak.svg" />
+    <link rel="preload" as="image" href="assets/mountains.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></symbol>
+      <symbol id="person" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="4" />
+        <path d="M4.5 21v-1a7.5 6 0 0 1 15 0v1" />
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.8-.25.8-.56v-2.17c-3.25.71-3.94-1.37-3.94-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.57-2.59-.3-5.31-1.29-5.31-5.76 0-1.27.45-2.31 1.2-3.13-.11-.3-.51-1.49.12-3.09 0 0 .98-.32 3.2 1.19a11 11 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.8.11 3.09a4.51 4.51 0 0 1 1.2 3.13c0 4.48-2.73 5.46-5.32 5.75.42.37.79 1.08.79 2.17v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#projects">跳到精选作品</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"><img src="assets/peak.svg" alt="" width="45" height="36" />Jiaxin Ma</a>
+        <nav id="nav" aria-label="主导航">
+          <a href="#home" aria-current="location">首页</a>
+          <a href="#projects">作品</a>
+          <a href="#about">关于我</a>
+          <a href="#honors">荣誉</a>
+        </nav>
+        <a class="github" href="https://github.com/jxm52076-crypto" target="_blank" rel="noopener"
+          ><svg class="icon"><use href="#github" /></svg>GitHub<svg class="icon"><use href="#out" /></svg
+        ></a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="切换导航">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="home" class="hero" aria-label="个人介绍">
+        <div class="wrap intro">
+          <p class="hello">
+            你好，我是<svg viewBox="0 0 40 38" aria-hidden="true">
+              <path d="M6 23 9 6m7 19L29 9m-7 24 14-4" />
+            </svg>
+          </p>
+          <h1>马佳欣<span lang="en">Jiaxin Ma</span></h1>
+          <p class="bio">
+            华东师范大学地理学硕士在读，研究数值模拟。<br />专注于 AI 应用、全栈开发与地理空间分析。
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#projects"
+              >查看作品 <svg class="icon"><use href="#down" /></svg
+            ></a>
+            <a class="btn secondary" href="#about"
+              ><svg class="icon"><use href="#person" /></svg> 关于我</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="projects">
+        <div class="heading">
+          <h2>精选作品<span lang="en">Selected Works</span></h2>
+          <a
+            class="more"
+            href="https://github.com/jxm52076-crypto?tab=repositories"
+            target="_blank"
+            rel="noopener"
+            >更多项目 <svg class="icon"><use href="#out" /></svg
+          ></a>
+        </div>
+        <div class="cards">
+          <article>
+            <div class="cover">
+              <img src="assets/travel.webp" width="960" height="540" alt="客机飞越上海的城市天际线" />
+            </div>
+            <h3>
+              <button data-detail="agent">
+                智能差旅助手 <svg class="icon"><use href="#out" /></svg>
+              </button>
+            </h3>
+            <p>把时间、预算和必去地点交给约束求解器，让 AI 生成的行程走得通。</p>
+            <ul class="tags">
+              <li>FastAPI</li>
+              <li>CP-SAT</li>
+              <li>RAG</li>
+            </ul>
+          </article>
+          <article>
+            <div class="cover">
+              <img src="assets/soil.webp" alt="针叶林下的根系与土层剖面插画" width="960" height="540" />
+            </div>
+            <h3>
+              <button data-detail="earth">
+                全球土壤呼吸预测 <svg class="icon"><use href="#out" /></svg>
+              </button>
+            </h3>
+            <p>结合野外观测与气候数据，预测不同气候情景下土壤释放的二氧化碳如何变化。</p>
+            <ul class="tags">
+              <li>XGBoost</li>
+              <li>SHAP</li>
+              <li>CMIP6</li>
+            </ul>
+          </article>
+          <article>
+            <div class="cover">
+              <img src="assets/gis.webp" alt="苏州城内的医院和路线示意" width="960" height="540" />
+            </div>
+            <h3>
+              <button data-detail="care">
+                安康引航 <svg class="icon"><use href="#out" /></svg>
+              </button>
+            </h3>
+            <p>在苏州地图上按科室和等级找医院，规划就医路线，比较不同区域的医疗资源分布。</p>
+            <ul class="tags">
+              <li>C#</li>
+              <li>WinForms</li>
+              <li>SuperMap GIS</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="wrap section split" id="about">
+        <div>
+          <h2>关于我<span lang="en">About Me</span></h2>
+          <p class="story">
+            本科做安康引航时，我想知道，地图上离我最近的医院，沿着路走过去也最近吗？后来做差旅助手，问题变得更复杂了。既要赶上博物馆的开放时间，又不能超预算，行程该怎么排？
+          </p>
+          <p class="story">我喜欢从这样的问题出发，把地图、数据和算法做成能帮人做决定的工具。</p>
+        </div>
+        <ol class="history">
+          <li>
+            <time>2026.04 – 2026.10</time>
+            <h3>加一量化（上海）科技有限公司</h3>
+            <p>全栈开发实习生</p>
+            <p>
+              用 React、TypeScript 和 Koa
+              开发行情、持仓与结算功能，搭建数据采集与入库流程，比较不同方法的电价预测误差。
+            </p>
+          </li>
+          <li>
+            <time>2025.09 – 至今</time>
+            <h3>华东师范大学</h3>
+            <p>地理学硕士在读 · 数值模拟方向</p>
+          </li>
+          <li>
+            <time>2021.09 – 2025.06</time>
+            <h3>成都理工大学</h3>
+            <p>地理信息科学本科 · 专业排名 2 / 72</p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap section split" id="honors">
+        <h2>荣誉与竞赛<span lang="en">Honors</span></h2>
+        <ul class="awards">
+          <li>
+            <time>2026</time>
+            <div>“华为杯”第二十三届中国研究生数学建模竞赛</div>
+            <strong>二等奖</strong>
+          </li>
+          <li>
+            <time>2025</time>
+            <div>国家级大学生创新创业训练计划项目<small>第二负责人 · 若尔盖草原蒸散发研究</small></div>
+            <strong>国家级立项</strong>
+          </li>
+          <li>
+            <time>2024</time>
+            <div>第六届“航天宏图&amp;华为云杯”PIE 软件开发者大赛<small>队长 · 二次开发赛道</small></div>
+            <strong>一等奖</strong>
+          </li>
+          <li>
+            <time>2023</time>
+            <div>第十二届全国大学生 GIS 应用技能大赛<small>队长</small></div>
+            <strong>一等奖</strong>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Jiaxin Ma</span>
+        <a class="more" href="https://github.com/jxm52076-crypto" target="_blank" rel="noopener"
+          ><svg class="icon"><use href="#github" /></svg> GitHub</a
+        >
+        <a class="more" href="#home"
+          >回到顶部 <svg class="icon up"><use href="#down" /></svg
+        ></a>
+      </div>
+    </footer>
+
+    <dialog aria-labelledby="agent-title" id="agent">
+      <form method="dialog"><button aria-label="关闭">×</button></form>
+      <p class="kicker">AI 应用开发 · 2026</p>
+      <h2 id="agent-title">智能差旅助手</h2>
+      <p>
+        “从上海去杭州两天，西湖和博物馆都要去，每天最多安排三个活动，门票总预算 150 元。”
+        这样的行程既要读懂需求，也要算清时间和费用。
+      </p>
+      <figure>
+        <img loading="lazy" src="assets/trip.webp" alt="杭州两日行程演示界面，地图展示分日路线" />
+        <figcaption>杭州两日行程演示 · 虚构行程，地图由高德地图提供</figcaption>
+      </figure>
+      <h3>先排程，再生成说明</h3>
+      <p>
+        我让模型提取地点、时间窗和预算，再用 OR-Tools CP-SAT
+        求解行程。代码复核费用、检查冲突，模型负责把结果写成便于阅读的计划。差旅政策问答结合向量检索和关键词检索，回答附上出处。
+      </p>
+      <h3>如何判断改动有效</h3>
+      <p>
+        我用 500 条分层用例覆盖 12 类意图、不同记忆状态和多轮对话。改进后，首次通过率从 55% 提高到
+        86%，响应时间中位数从 26 秒降到 13.4 秒。
+      </p>
+      <p class="note">以上为个人开发版本的评测结果。公开仓库提供演示版，功能和评测环境有所不同。</p>
+      <a
+        class="btn primary"
+        href="https://github.com/jxm52076-crypto/travel-agent-v2"
+        target="_blank"
+        rel="noopener"
+        >查看 GitHub 项目 <svg class="icon"><use href="#out" /></svg
+      ></a>
+    </dialog>
+    <dialog aria-labelledby="earth-title" id="earth">
+      <form method="dialog"><button aria-label="关闭">×</button></form>
+      <p class="kicker">机器学习 · 本科毕业论文 · 2025</p>
+      <h2 id="earth-title">全球土壤呼吸预测</h2>
+      <p>
+        土壤呼吸会把碳以二氧化碳的形式释放到大气中。气候变暖后，这一过程在哪些区域变化最明显？我用三组实地观测数据和气候模拟结果来研究这个问题。
+      </p>
+      <dl>
+        <div>
+          <dt>空间分辨率</dt>
+          <dd>0.25°</dd>
+        </div>
+        <div>
+          <dt>预测时段</dt>
+          <dd>2030–2100</dd>
+        </div>
+        <div>
+          <dt>气候情景</dt>
+          <dd>3 组</dd>
+        </div>
+      </dl>
+      <h3>从观测点推算到全球网格</h3>
+      <p>
+        我整合了中国森林生态系统、SRDB-V5 和加拿大 ABoVE
+        区域的观测记录，将气温、土壤水分、植被等变量对齐到统一网格。补充加拿大样本有助于缓解高纬度地区观测稀疏的问题。
+      </p>
+      <h3>模型如何做出预测</h3>
+      <p>
+        我用十折交叉验证为 XGBoost 选择参数，再用 SHAP
+        分析变量贡献。土壤温度对模型输出的贡献最大，其次是高程、总初级生产力和土壤水分。
+      </p>
+      <h3>研究发现</h3>
+      <p>
+        模型预测全球土壤呼吸总体呈上升趋势。在高排放情景 SSP585
+        下，草地和高纬度森林的变化尤其明显。结果基于气候情景模拟，仍受观测点分布和气候模型不确定性的影响。
+      </p>
+    </dialog>
+    <dialog aria-labelledby="care-title" id="care">
+      <form method="dialog"><button aria-label="关闭">×</button></form>
+      <p class="kicker">GIS 桌面应用 · 软件著作权 · 2022</p>
+      <h2 id="care-title">安康引航</h2>
+      <p>
+        地图上直线距离最近的医院，沿路走也最近吗？我用苏州的医院、道路和行政区划数据开发了一套医疗信息查询分析系统。
+      </p>
+      <figure>
+        <img
+          loading="lazy"
+          src="assets/medical.webp"
+          alt="安康引航桌面程序，苏州医院地图右侧为等级与科室筛选区"
+        />
+        <figcaption>安康引航 · 医院查询和地图联动界面</figcaption>
+      </figure>
+      <h3>找医院，算路线</h3>
+      <p>
+        系统收录 83
+        家医疗机构。用户可以搜索名称、筛选科室和医院等级，也可以直接在地图上框选。路线计算以道路长度为权重，在约
+        11.75 万条弧段、7.6 万个节点上求最短路径，支持途经点和避让路段。
+      </p>
+      <h3>比较资源分布</h3>
+      <p>我用空间插值和分级符号专题图展示医疗资源的空间差异，让使用者能在单个医院和区域分布之间切换。</p>
+      <a
+        class="btn primary"
+        href="https://github.com/jxm52076-crypto/ankang-yinhang"
+        target="_blank"
+        rel="noopener"
+        >查看 GitHub 项目 <svg class="icon"><use href="#out" /></svg
+      ></a>
+    </dialog>
+  </body>
+</html>
